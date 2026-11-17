@@ -1,1 +1,38 @@
-/* Här skrivs all din CSS */
+body {
+    /* Bakgrund med en röd nyans som går från mörkare till ljusare */
+    background: linear-gradient(90deg, #9e1b1b 0%, #c82828 45%, #e64545 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 25px 30px;
+    font-family: "Times New Roman", Times, serif;
+    color: #000000;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 2rem;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin-bottom: 16px;
+}
+
+/* Skådespelarlistan (utan punkter, med samma radavstånd som styckena) */
+.cast-list {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cast-list li {
+    margin-bottom: 16px;
+}
