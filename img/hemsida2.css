@@ -1,0 +1,148 @@
+html {
+  font-size: 13px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #014B43;
+  color: #111111;
+}
+
+
+.header {
+  width: 100%;
+  max-width: 1230px;
+  min-height:60px;
+  margin: 0 auto;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  background-color: #099078;
+  border-radius: 5px;
+}
+
+.header h1 {
+  font-size: 2rem;
+  color: #FFD6D1;
+  font-family: 'Arial Black', sans-serif;
+  letter-spacing: 5px;
+}
+
+.nav {
+  width: 100%;
+  max-width: 1230px;
+  min-height: 50px;
+  margin: 12px auto;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  background-color: #099078;
+  border-radius: 5px;
+}
+
+.nav a {
+  color: #FFD6D1;
+  font-weight: bold;
+  text-decoration: underline;
+  font-size: 1.8rem;
+}
+
+
+.content-grid {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto 16px auto;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+
+.content-box {
+  position: relative;
+  background-color: #222222;
+  min-height: 140px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 4px;
+  overflow: hidden;
+  border-radius: 10px;
+  transition: transform 0.25s ease;
+}
+
+.content-box img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  z-index: 0;
+}
+
+
+.content-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.2));
+  z-index: 1;
+}
+
+.content-box h2,
+.content-box p {
+  position: relative;
+  z-index: 2;
+  color: #ffffff;
+}
+
+.content-box h2 {
+  font-size: 1.15rem;
+}
+
+.content-box p {
+  font-size: 0.95rem;
+}
+
+
+.footer {
+  width: 100%;
+  max-width: 1230px;
+  min-height: 50px;
+  margin: 0 auto;
+  border: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 14px;
+  text-align: center;
+  background-color: #099078;
+  color: #FFD6D1;
+  border-radius: 5px;
+}
+
+
+@media (max-width: 768px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.content-box:hover {
+  transform: scale(1.04); /* Adjust e.g. to 1.03 for subtle or 1.06 for stronger */
+}
