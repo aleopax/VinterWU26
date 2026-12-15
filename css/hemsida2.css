@@ -133,16 +133,5 @@ body {
   text-align: center;
   background-color: #099078;
   color: #FFD6D1;
-  border-radius: 5px;
-}
-
-
-@media (max-width: 768px) {
-  .content-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-.content-box:hover {
-  transform: scale(1.04); /* Adjust e.g. to 1.03 for subtle or 1.06 for stronger */
+  border-radius: 5px; 
 }
